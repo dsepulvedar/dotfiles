@@ -126,6 +126,8 @@ alias ic="ibmcloud"
 alias curln="/usr/local/opt/curl/bin/curl"
 alias cbcp="pbcopy"
 alias cbp="pbpaste"
+# Claude con la cuenta personal: config, login y sesiones aparte de ~/.claude (trabajo)
+alias claude-personal='CLAUDE_CONFIG_DIR="$HOME/.claude-personal" claude'
 
 ###############################################################################
 # Alias                                                                       #
@@ -141,4 +143,6 @@ export LIBRARY_PATH=/usr/local/opt/curl/lib
 export VOLTA_HOME="$HOME/.volta"
 export PATH="$VOLTA_HOME/bin:$PATH"
 
-# Freetds
+
+# Secretos fuera del repo
+[[ -f ~/.zshrc.local ]] && source ~/.zshrc.local
